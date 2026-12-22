@@ -28,7 +28,7 @@ If the link only shows source code, copy it into a new script in Tampermonkey an
 
 ## Settings
 
-Settings are saved automatically. The panel is in Chinese, so the settings and options below follow the order they appear in there.
+Settings are saved automatically. The panel is in Chinese; the table lists its settings and options in the same order.
 
 | Setting | Options | Default | Notes |
 | --- | --- | --- | --- |
